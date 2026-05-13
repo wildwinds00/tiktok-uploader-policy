@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Privacy Policy for TikTok Local Upload Dashboard — explains what information the local tool accesses, how OAuth tokens are used, and how users can revoke access."
+    />
+    <meta name="robots" content="index, follow" />
+    <title>Privacy Policy — TikTok Local Upload Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a
+          class="site-header__brand"
+          href="index.html"
+          aria-label="TikTok Local Upload Dashboard — Home"
+        >
+          TikTok Local Upload Dashboard
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article aria-labelledby="privacy-title">
+        <header class="hero">
+          <h1 id="privacy-title">Privacy Policy</h1>
+          <p class="lead">Last updated: 2026-05-13</p>
+        </header>
+
+        <p class="section-meta">
+          This Privacy Policy describes what information TikTok Local Upload
+          Dashboard (the "Service") accesses, how that information is used, and
+          the choices you have. The Service is a local tool that runs on your
+          own computer. It is not affiliated with, endorsed by, or sponsored by
+          TikTok.
+        </p>
+
+        <nav class="toc" aria-label="Table of contents">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#info-collect">Information We Collect</a></li>
+            <li><a href="#tiktok-account">TikTok Account Information</a></li>
+            <li><a href="#oauth-tokens">OAuth Tokens</a></li>
+            <li><a href="#video-files">Video Files</a></li>
+            <li><a href="#use-info">How We Use Information</a></li>
+            <li><a href="#storage">Data Storage</a></li>
+            <li><a href="#sharing">Data Sharing</a></li>
+            <li><a href="#retention">Data Retention</a></li>
+            <li><a href="#user-control">User Control and Revocation</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#children">Children's Privacy</a></li>
+            <li><a href="#changes">Changes to This Policy</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </nav>
+
+        <section id="info-collect" aria-labelledby="info-collect-title">
+          <h2 id="info-collect-title">1. Information We Collect</h2>
+          <p>
+            The Service collects only the information necessary to perform its
+            single task: helping you upload your own video files from your own
+            computer to your own TikTok account. The information involved falls
+            into three categories: (a) basic TikTok account information you
+            authorize via OAuth, (b) OAuth tokens issued by TikTok, and (c)
+            video files you explicitly select.
+          </p>
+        </section>
+
+        <section id="tiktok-account" aria-labelledby="tiktok-account-title">
+          <h2 id="tiktok-account-title">2. TikTok Account Information</h2>
+          <p>
+            When you sign in through TikTok Login Kit, the Service uses the
+            <code>user.info.basic</code> scope to read basic profile information
+            about the authenticated TikTok user (such as the open ID and display
+            name). This information is used only to identify which TikTok
+            account you have connected, so the Service can show you the correct
+            account and so uploads are sent to the correct destination.
+          </p>
+        </section>
+
+        <section id="oauth-tokens" aria-labelledby="oauth-tokens-title">
+          <h2 id="oauth-tokens-title">3. OAuth Tokens</h2>
+          <p>
+            To call the TikTok Content Posting API on your behalf, the Service
+            obtains and uses OAuth access tokens, and may use refresh tokens to
+            renew expired access tokens. These tokens are issued by TikTok and
+            are scoped to the permissions you have granted.
+          </p>
+          <ul>
+            <li>
+              Tokens are used only to provide the upload functionality you have
+              authorized.
+            </li>
+            <li>
+              Tokens are not sold, rented, or shared with any third party.
+            </li>
+            <li>
+              Tokens are stored in your local environment, or in an environment
+              that you control.
+            </li>
+            <li>
+              You can revoke the Service's access at any time from your TikTok
+              account settings (see
+              <a href="#user-control">User Control and Revocation</a>).
+            </li>
+          </ul>
+        </section>
+
+        <section id="video-files" aria-labelledby="video-files-title">
+          <h2 id="video-files-title">4. Video Files</h2>
+          <p>
+            The Service uploads only the specific video files you select from
+            your local computer. Selected video files are read in order to be
+            transmitted to the TikTok Content Posting API using the
+            <code>video.upload</code> scope. Uploaded videos are placed into
+            your TikTok inbox/drafts using the inbox upload flow. The Service
+            does not auto-publish videos to TikTok; you must complete the final
+            publish step inside the official TikTok app or website.
+          </p>
+          <p>
+            The Service does not scan your computer, does not browse your file
+            system in the background, and does not transmit any file you have
+            not explicitly chosen to upload.
+          </p>
+        </section>
+
+        <section id="use-info" aria-labelledby="use-info-title">
+          <h2 id="use-info-title">5. How We Use Information</h2>
+          <p>The information described above is used only to:</p>
+          <ul>
+            <li>Authenticate you with TikTok via OAuth.</li>
+            <li>Identify which TikTok account you have connected.</li>
+            <li>
+              Upload the videos you select to the TikTok Content Posting API on
+              your behalf.
+            </li>
+            <li>
+              Maintain your session locally so you do not need to re-authorize
+              each time you start the Service.
+            </li>
+          </ul>
+          <p>
+            The Service does <strong>not</strong> use your information for
+            advertising, profiling, behavioral tracking, or any purpose
+            unrelated to the TikTok upload functionality described above.
+          </p>
+        </section>
+
+        <section id="storage" aria-labelledby="storage-title">
+          <h2 id="storage-title">6. Data Storage</h2>
+          <p>
+            OAuth tokens, the connected TikTok user's basic profile, and any
+            local configuration are stored on your own computer or in an
+            environment you control. The Service does not operate a central
+            multi-tenant server that aggregates user data.
+          </p>
+        </section>
+
+        <section id="sharing" aria-labelledby="sharing-title">
+          <h2 id="sharing-title">7. Data Sharing</h2>
+          <p>The Service does not sell personal information. Specifically:</p>
+          <ul>
+            <li>
+              The Service does not sell, rent, or trade your personal data.
+            </li>
+            <li>
+              The Service does not perform advertising tracking or share data
+              with advertising networks.
+            </li>
+            <li>
+              The Service does not collect personal information beyond what is
+              needed to perform the upload functionality.
+            </li>
+            <li>
+              The only third party that necessarily receives data is TikTok
+              itself, because the Service calls the TikTok API on your behalf
+              using the scopes you granted.
+            </li>
+          </ul>
+        </section>
+
+        <section id="retention" aria-labelledby="retention-title">
+          <h2 id="retention-title">8. Data Retention</h2>
+          <p>
+            OAuth tokens and basic profile information are retained locally
+            until you revoke access from your TikTok account settings, sign out
+            inside the Service, or remove the Service's local data directory.
+            Once tokens are revoked, they can no longer be used to access your
+            TikTok account.
+          </p>
+        </section>
+
+        <section id="user-control" aria-labelledby="user-control-title">
+          <h2 id="user-control-title">9. User Control and Revocation</h2>
+          <p>
+            You have full control over the Service's access to your TikTok
+            account:
+          </p>
+          <ul>
+            <li>
+              You can revoke the Service's authorization at any time from
+              <em
+                >TikTok → Settings and privacy → Security and login → Manage app
+                permissions</em
+              >
+              (the exact path may vary depending on the TikTok client).
+            </li>
+            <li>
+              Once revoked, the Service's access tokens and refresh tokens stop
+              working immediately.
+            </li>
+            <li>
+              You can also delete the Service's local data directory to remove
+              any locally cached tokens and configuration.
+            </li>
+            <li>
+              For data deletion or other privacy-related requests, contact
+              <a href="mailto:wildwinds00@gmail.com">wildwinds00@gmail.com</a>.
+            </li>
+          </ul>
+        </section>
+
+        <section id="security" aria-labelledby="security-title">
+          <h2 id="security-title">10. Security</h2>
+          <p>
+            The Service uses HTTPS for all communication with the TikTok API,
+            and follows the OAuth 2.0 flow recommended by TikTok. Because the
+            Service runs locally and stores tokens on your own machine, the
+            security of stored tokens depends on the security of your computer
+            (operating system, user account, and disk encryption). You should
+            keep your computer up to date and protect your user account with a
+            strong password.
+          </p>
+        </section>
+
+        <section id="children" aria-labelledby="children-title">
+          <h2 id="children-title">11. Children's Privacy</h2>
+          <p>
+            The Service is not directed to children under the age of 13 (or the
+            minimum age required by your jurisdiction or by TikTok). The Service
+            does not knowingly collect personal information from children. If
+            you believe a child has used the Service, please contact us so the
+            relevant information can be removed.
+          </p>
+        </section>
+
+        <section id="changes" aria-labelledby="changes-title">
+          <h2 id="changes-title">12. Changes to This Policy</h2>
+          <p>
+            This Privacy Policy may be updated from time to time. The "Last
+            updated" date at the top of this page indicates the most recent
+            revision. Material changes will be reflected in the updated date.
+            Continued use of the Service after a change indicates acceptance of
+            the updated Policy.
+          </p>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">13. Contact</h2>
+          <p>
+            For questions, data deletion requests, or any privacy-related
+            inquiry, contact
+            <a href="mailto:wildwinds00@gmail.com">wildwinds00@gmail.com</a>.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="site-footer__inner">
+        <p class="disclaimer">
+          TikTok Local Upload Dashboard is not affiliated with, endorsed by, or
+          sponsored by TikTok.
+        </p>
+        <p>Last updated: 2026-05-13</p>
+        <p>
+          <a href="index.html">Home</a> ·
+          <a href="terms.html">Terms of Service</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TikTok Local Upload Dashboard — a local tool that helps users upload self-selected video files from their computer to their own TikTok account using the TikTok Content Posting API."
+    />
+    <meta name="robots" content="index, follow" />
+    <title>TikTok Local Upload Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a
+          class="site-header__brand"
+          href="index.html"
+          aria-label="TikTok Local Upload Dashboard — Home"
+        >
+          TikTok Local Upload Dashboard
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">TikTok Local Upload Dashboard</h1>
+        <p class="lead">
+          Local tool for uploading user-selected videos to TikTok.
+        </p>
+      </section>
+
+      <section aria-labelledby="overview-title">
+        <h2 id="overview-title">Overview</h2>
+        <p>
+          TikTok Local Upload Dashboard is a local desktop utility that helps an
+          individual user upload their own video files, stored on their own
+          computer, to their own TikTok account. The user selects each video
+          manually and authorizes the upload. Nothing is published automatically
+          without an explicit action by the user.
+        </p>
+        <p>
+          The dashboard authenticates with TikTok through the official
+          <strong>TikTok Login Kit</strong> and uploads videos through the
+          official <strong>TikTok Content Posting API</strong>. It operates
+          strictly within the OAuth scopes the user has granted.
+        </p>
+
+        <div class="callout" role="note" aria-label="Affiliation disclaimer">
+          <strong>Not affiliated with TikTok.</strong> This project is an
+          independent tool. TikTok Local Upload Dashboard is not affiliated
+          with, endorsed by, or sponsored by TikTok, ByteDance Ltd., or any of
+          their subsidiaries.
+        </div>
+      </section>
+
+      <section aria-labelledby="features-title">
+        <h2 id="features-title">Key Features</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>User-Selected Files Only</h3>
+            <p>
+              The dashboard never scans, ingests, or uploads files on its own.
+              Each upload begins when the user explicitly selects a video from
+              their local computer.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Inbox Upload Flow</h3>
+            <p>
+              Uploads use the <code>video.upload</code> scope and the TikTok
+              Content Posting API <em>Inbox</em> flow. Videos are delivered to
+              the user's TikTok drafts/inbox so the user can review and finalize
+              posting inside TikTok.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Explicit User Consent</h3>
+            <p>
+              The dashboard does not auto-publish to TikTok. The user must
+              confirm each upload inside the dashboard, and must complete the
+              final publish step inside the official TikTok app or website.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Local-First Data</h3>
+            <p>
+              OAuth tokens and configuration stay in the user's local
+              environment. The project does not run a multi-tenant backend, does
+              not sell user data, and does not perform advertising tracking.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="api-title">
+        <h2 id="api-title">TikTok API Usage</h2>
+        <p>
+          The dashboard uses only the TikTok APIs and scopes required to perform
+          its single task.
+        </p>
+        <ul>
+          <li>
+            <strong>TikTok Login Kit</strong> — used to authenticate the user
+            via OAuth so the user can authorize this tool to upload videos to
+            their own account.
+          </li>
+          <li>
+            <strong>TikTok Content Posting API</strong> — used to upload the
+            user's selected video files into the user's TikTok inbox/drafts.
+          </li>
+        </ul>
+        <p>OAuth scopes requested:</p>
+        <ul>
+          <li>
+            <code>user.info.basic</code> — read the authenticated user's basic
+            profile (e.g. open ID, display name) to confirm which account the
+            videos are being uploaded to.
+          </li>
+          <li>
+            <code>video.upload</code> — upload videos to the authenticated
+            user's TikTok inbox for review before publishing.
+          </li>
+        </ul>
+        <p>
+          The dashboard does not request, store, or use any scope or permission
+          beyond what is listed above.
+        </p>
+      </section>
+
+      <section aria-labelledby="responsibility-title">
+        <h2 id="responsibility-title">User Responsibility</h2>
+        <p>
+          The user is solely responsible for the videos they choose to upload,
+          including copyright, likeness rights, and compliance with TikTok's
+          Community Guidelines and Terms of Service. Use of this tool does not
+          grant any rights, licenses, or guarantees regarding uploaded content.
+        </p>
+        <p>
+          For full terms, see the
+          <a href="terms.html">Terms of Service</a>. For information about how
+          user data is handled, see the
+          <a href="privacy.html">Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>
+          Questions, data deletion requests, or other inquiries:
+          <a href="mailto:wildwinds00@gmail.com">wildwinds00@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="site-footer__inner">
+        <p class="disclaimer">
+          TikTok Local Upload Dashboard is not affiliated with, endorsed by, or
+          sponsored by TikTok.
+        </p>
+        <p>Last updated: 2026-05-13</p>
+        <p>
+          <a href="terms.html">Terms of Service</a> ·
+          <a href="privacy.html">Privacy Policy</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
